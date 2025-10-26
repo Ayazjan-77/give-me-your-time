@@ -1,0 +1,5 @@
+{
+  "name": "5-Minute Study Course Generator",
+  "description": "An AI-powered application that generates a concise 5-minute study course for engineering and medical students on how to effectively study Physics, Math, Chemistry, and Biology.",
+  "requestFramePermissions": []
+}
